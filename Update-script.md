@@ -1,5 +1,5 @@
 ## The script below can be used to manage the core code and git plugins from the command line.
-As previously stated - this is for use on the dev or localhost setup being used to create the codebase, not for use directly on the server.
+As previously stated - this is for use on the dev or localhost setup being used to create the codebase, not for use directly on the server. When code is migrated across to the TEST and LIVE servers, the .git folder should be removed.
 
     cd /path/to/your/moodle
     git pull

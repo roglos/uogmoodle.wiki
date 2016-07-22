@@ -30,6 +30,8 @@ lib/editor/tinymce/plugins/helixmedia - Part of Helix/Medial plugin set
 
 local/codechecker - Developer tool to ensure all code is following Moodle standards. Not really needed on Live site, but maintained there in order to keep codebase the same across DEV, TEST & LIVE
 
+local/adminer - Developer tool for accessing database. Restricted to site admin only. Currently not installed via github.
+
 mod/helixmedia - Part of Helix/Medial plugin set
 
 mod/turnitintooltwo - Part of TII collection of plugins
